@@ -1,8 +1,8 @@
 # promptalias
 
-[![validate](https://github.com/frontsteplabs/promptalias/actions/workflows/validate.yml/badge.svg)](https://github.com/frontsteplabs/promptalias/actions/workflows/validate.yml)
+[![validate](https://github.com/newfound-labs/promptalias/actions/workflows/validate.yml/badge.svg)](https://github.com/newfound-labs/promptalias/actions/workflows/validate.yml)
 
-**[The visual walkthrough is at frontsteplabs.github.io/promptalias](https://frontsteplabs.github.io/promptalias/)** —
+**[The visual walkthrough is at newfound-labs.github.io/promptalias](https://newfound-labs.github.io/promptalias/)** —
 what a prompt is, the seven of them, how a typed sentence reaches one, and what is actually
 measured.
 
@@ -79,7 +79,7 @@ happened — re-run the block above.
 Now that this repo is public, install from GitHub instead of a local path:
 
 ```sh
-npx skills add frontsteplabs/promptalias --global --all
+npx skills add newfound-labs/promptalias --global --all
 ```
 
 That also sets `Source:` to the repo rather than `local`, which is what makes
